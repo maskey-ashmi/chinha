@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "Chinha-Verify",
+    "slug": "chinha-verify",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1e3a8a"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "extra": {
+      "firebaseConfig": {
+        "apiKey": "YOUR_FIREBASE_API_KEY",
+        "authDomain": "your-project.firebaseapp.com",
+        "projectId": "your-project-id",
+        "storageBucket": "your-project.appspot.com",
+        "messagingSenderId": "123456789012",
+        "appId": "1:123456789012:web:abc123def456"
+      }
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.techleadhers.chinhaverify",
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "We need Face ID to securely verify your identity",
+        "NSLocationWhenInUseUsageDescription": "We need your location to verify your physical presence at the workplace",
+        "NSSpeechRecognitionUsageDescription": "We use speech synthesis to provide audio instructions in Nepali"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1e3a8a"
+      },
+      "permissions": [
+        "android.permission.USE_BIOMETRIC",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION"
+      ],
+      "package": "com.techleadhers.chinhaverify"
+    },
+    "plugins": [
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Allow $(PRODUCT_NAME) to use Face ID"
+        }
+      ]
+    ]
+  }
+}
